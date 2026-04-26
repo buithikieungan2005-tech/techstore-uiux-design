@@ -20,7 +20,7 @@ Tập trung vào việc rút gọn hành trình mua hàng, giảm friction và t
 * Lọc sản phẩm: theo giá, thương hiệu, cấu hình
 * Checkout: guest và member
 
-## Design System: vui lòng xem trong link
+## Design System: vui lòng xem trong link figma,các data cần thiết vui lòng tự tải về vì mình có vấn đề về máy 
 
 ## Key Decisions
 
